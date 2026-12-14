@@ -1,17 +1,18 @@
 ---
 name: Complete Maze
-tagline: Disegna un labirinto, e trova la via
-description: Editor di labirinti in Tkinter con risolutore BFS animato. Disegni i muri col mouse, scegli partenza e arrivo, e il programma colora il percorso passo per passo.
-highlight: BFS animata su una griglia
+tagline: Disegna un labirinto, e la BFS trova la via
+description: Editor di labirinti in Tkinter con risolutore BFS animato, dove disegni i muri, scegli partenza e arrivo e vedi il percorso colorarsi passo per passo. Il primo progetto con interfaccia grafica.
+highlight: BFS animata · Tkinter · prima GUI
 stack:
-  - Python
-languages: [Python]
+  linguaggi: [Python]
 types: [game, tool]
 priority: 5
 status: finished
 start_date: 2019-09
 end_date: 2019-12
 ---
+
+Un editor di labirinti in Tkinter con un risolutore BFS che mostra il percorso mentre lo trova.
 
 ## Contesto
 
@@ -62,6 +63,6 @@ Il risolutore è una **BFS**: una coda di celle da visitare, un dizionario che r
 
 ## Stato e limiti
 
-Progetto concluso, non più mantenuto: ha funzionato per l'open day e per imparare.
+Progetto concluso: ha funzionato per l'open day e per imparare.
 
 I limiti, onesti: è un file unico da dieci kilobyte con variabili globali, e oggi lo dividerei in classi; l'ho commentato io stesso come "funziona ma è ottimizzato male", perché ridisegna tutta la griglia a ogni cella visitata; nel repository è finita anche la cartella `venv`, che non andrebbe versionata; e non ci sono test, perché la verifica era disegnare un labirinto e guardare.
